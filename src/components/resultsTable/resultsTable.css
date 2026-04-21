@@ -1,0 +1,12 @@
+.results-table{
+    width: 100%;
+}
+
+.results-table td{
+    border: 1px solid;
+    text-align: center;
+}
+
+.results-table-header{
+    background: #80808057;
+}

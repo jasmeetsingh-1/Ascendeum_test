@@ -1,0 +1,29 @@
+.play-area-container{
+    margin: 30px 60px;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.play-area-heading{
+    font-family: monospace;
+}
+
+.playarea-row{
+    display: flex;
+    justify-content: space-around;
+    gap: 12px;
+    margin: 10px 0;
+}
+
+.playarea-col{
+    width: 100%;
+    height: 40px;
+    border: 1px solid black;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.playarea-col.redDot{
+    background-color: red;
+    border-color: red;
+}
